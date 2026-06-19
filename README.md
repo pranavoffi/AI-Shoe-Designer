@@ -59,7 +59,7 @@ AI-Shoe-Designer/
 ### 1) Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/AI-Shoe-Designer.git
+git clone https://github.com/pranavoffi/AI-Shoe-Designer.git
 cd AI-Shoe-Designer
 ```
 
